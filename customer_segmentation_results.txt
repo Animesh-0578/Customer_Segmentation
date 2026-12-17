@@ -1,0 +1,79 @@
+================================================================================
+CUSTOMER SEGMENTATION - PROJECT RESULTS
+================================================================================
+
+Total Customers: 500
+Number of Clusters: 10
+Silhouette Score: 0.1466
+
+CLUSTER CHARACTERISTICS:
+================================================================================
+               Age  Annual_Income  Spending_Score  Purchase_Frequency  Total_Purchases  Average_Transaction
+Cluster                                                                                                    
+0        36.893617   40572.063830       30.106383           25.978723        21.468085           654.787234
+1        44.975610  124880.512195       77.658537           38.829268        78.487805           703.365854
+2        34.436364   79518.109091       35.418182           35.654545        63.763636           237.872727
+3        26.018182   63648.618182       82.254545           41.945455        38.927273           491.309091
+4        47.270833  105783.541667       84.354167           14.541667        77.125000           403.812500
+5        38.744681  124680.404255       41.553191           23.829787        44.404255           812.851064
+6        53.277778   77231.351852       63.888889           22.777778        20.129630           225.444444
+7        56.568182   47602.000000       61.068182           35.659091        67.704545           682.704545
+8        50.759259   99508.518519       86.370370           21.962963        21.592593           750.407407
+9        54.727273   59455.781818       29.600000           10.890909        60.854545           494.563636
+
+SEGMENT PROFILES:
+================================================================================
+ Cluster  Size   Avg_Age    Avg_Income  Avg_Spending  Avg_Frequency         Segment_Name
+       0    47 36.893617  40572.063830     30.106383      25.978723      Budget Shoppers
+       1    41 44.975610 124880.512195     77.658537      38.829268    Premium Customers
+       2    55 34.436364  79518.109091     35.418182      35.654545      Frequent Buyers
+       3    55 26.018182  63648.618182     82.254545      41.945455        High Spenders
+       4    48 47.270833 105783.541667     84.354167      14.541667    Premium Customers
+       5    47 38.744681 124680.404255     41.553191      23.829787 Occasional Customers
+       6    54 53.277778  77231.351852     63.888889      22.777778        High Spenders
+       7    44 56.568182  47602.000000     61.068182      35.659091        High Spenders
+       8    54 50.759259  99508.518519     86.370370      21.962963    Premium Customers
+       9    55 54.727273  59455.781818     29.600000      10.890909 Occasional Customers
+
+BUSINESS RECOMMENDATIONS:
+================================================================================
+
+Budget Shoppers (Cluster 0):
+  - Size: 47 customers (9.4%)
+  - Strategy: Value deals, discounts, affordable options
+
+Premium Customers (Cluster 1):
+  - Size: 41 customers (8.2%)
+  - Strategy: VIP treatment, exclusive offers, premium services
+
+Frequent Buyers (Cluster 2):
+  - Size: 55 customers (11.0%)
+  - Strategy: Retention focus, subscription models
+
+High Spenders (Cluster 3):
+  - Size: 55 customers (11.0%)
+  - Strategy: Loyalty programs, personalized recommendations
+
+Premium Customers (Cluster 4):
+  - Size: 48 customers (9.6%)
+  - Strategy: VIP treatment, exclusive offers, premium services
+
+Occasional Customers (Cluster 5):
+  - Size: 47 customers (9.4%)
+  - Strategy: Engagement campaigns, re-activation strategies
+
+High Spenders (Cluster 6):
+  - Size: 54 customers (10.8%)
+  - Strategy: Loyalty programs, personalized recommendations
+
+High Spenders (Cluster 7):
+  - Size: 44 customers (8.8%)
+  - Strategy: Loyalty programs, personalized recommendations
+
+Premium Customers (Cluster 8):
+  - Size: 54 customers (10.8%)
+  - Strategy: VIP treatment, exclusive offers, premium services
+
+Occasional Customers (Cluster 9):
+  - Size: 55 customers (11.0%)
+  - Strategy: Engagement campaigns, re-activation strategies
